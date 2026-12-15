@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cafe Komorebi｜こもれび珈琲店</title>
+  <meta name="description" content="街角の小さな珈琲店、こもれび珈琲店。自家焙煎のコーヒーと手づくりの焼き菓子でお待ちしています。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hachi+Maru+Pop&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+
+  <!-- ヘッダー -->
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a href="#top" class="logo">
+        <span class="logo__text">こもれび珈琲店</span>
+      </a>
+      <button class="nav-toggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <ul>
+          <li><a href="#about">私たちについて</a></li>
+          <li><a href="#menu">メニュー</a></li>
+          <li><a href="#news">お知らせ</a></li>
+          <li><a href="#access">アクセス</a></li>
+          <li><a href="#contact" class="nav__cta">お問い合わせ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ヒーロー -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="hero__sub">Since 2015 ・ 自家焙煎珈琲</p>
+          <h1 class="hero__title">木もれ日のように、<br>やさしい一杯を。</h1>
+          <p class="hero__lead">街角の小さな珈琲店です。<br>丁寧に焙煎したコーヒーと手づくりの焼き菓子で、<br class="pc-only">ほっとひと息つける時間をお届けします。</p>
+          <div class="hero__buttons">
+            <a href="#menu" class="btn btn--primary">メニューを見る</a>
+            <a href="#access" class="btn btn--ghost">店舗情報</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 私たちについて -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section__head">
+          <p class="section__en">About</p>
+          <h2 class="section__title">私たちについて</h2>
+        </div>
+        <div class="about__grid">
+          <div class="about__text fade-in">
+            <p>こもれび珈琲店は、2015年に小さな焙煎機ひとつから始まりました。</p>
+            <p>世界各地の農園から届いた生豆を、店内で毎日少しずつ焙煎。豆の個性がいちばん輝くポイントを探しながら、一杯一杯ハンドドリップでお淹れしています。</p>
+            <p>忙しい毎日の中で、ふっと肩の力が抜けるような場所でありたい。そんな想いで、今日もお店を開けています。</p>
+          </div>
+          <ul class="features">
+            <li class="feature fade-in">
+              <span class="feature__num">01</span>
+              <h3>毎日焙煎</h3>
+              <p>その日に飲む分だけを焙煎し、いつでも新鮮な香りを。</p>
+            </li>
+            <li class="feature fade-in">
+              <span class="feature__num">02</span>
+              <h3>ハンドドリップ</h3>
+              <p>注文を受けてから、一杯ずつ丁寧にお淹れします。</p>
+            </li>
+            <li class="feature fade-in">
+              <span class="feature__num">03</span>
+              <h3>手づくり菓子</h3>
+              <p>コーヒーに合う焼き菓子を、毎朝店内で焼き上げています。</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- メニュー -->
+    <section class="section menu" id="menu">
+      <div class="container">
+        <div class="section__head">
+          <p class="section__en">Menu</p>
+          <h2 class="section__title">メニュー</h2>
+        </div>
+        <div class="menu__grid">
+          <div class="menu__card fade-in">
+            <h3 class="menu__cat">Coffee</h3>
+            <dl class="menu__list">
+              <div><dt><span class="menu__thumb"><img src="images/blend.jpg" alt="本日のブレンド" loading="lazy" onerror="if(this.src.endsWith('.jpg')){this.src=this.src.replace(/\.jpg$/,'.svg')}else{this.remove()}"></span><span class="menu__name">本日のブレンド</span></dt><dd>¥480</dd></div>
+              <div><dt><span class="menu__thumb"><img src="images/komorebi-blend.jpg" alt="こもれびブレンド（深煎り）" loading="lazy" onerror="if(this.src.endsWith('.jpg')){this.src=this.src.replace(/\.jpg$/,'.svg')}else{this.remove()}"></span><span class="menu__name">こもれびブレンド（深煎り）</span></dt><dd>¥520</dd></div>
+              <div><dt><span class="menu__thumb"><img src="images/single-origin.jpg" alt="シングルオリジン" loading="lazy" onerror="if(this.src.endsWith('.jpg')){this.src=this.src.replace(/\.jpg$/,'.svg')}else{this.remove()}"></span><span class="menu__name">シングルオリジン</span></dt><dd>¥600〜</dd></div>
+              <div><dt><span class="menu__thumb"><img src="images/latte.jpg" alt="カフェラテ" loading="lazy" onerror="if(this.src.endsWith('.jpg')){this.src=this.src.replace(/\.jpg$/,'.svg')}else{this.remove()}"></span><span class="menu__name">カフェラテ</span></dt><dd>¥550</dd></div>
+            </dl>
+          </div>
+          <div class="menu__card fade-in">
+            <h3 class="menu__cat">Sweets</h3>
+            <dl class="menu__list">
+              <div><dt><span class="menu__thumb"><img src="images/tart.jpg" alt="季節のタルト" loading="lazy" onerror="if(this.src.endsWith('.jpg')){this.src=this.src.replace(/\.jpg$/,'.svg')}else{this.remove()}"></span><span class="menu__name">季節のタルト</span></dt><dd>¥580</dd></div>
+              <div><dt><span class="menu__thumb"><img src="images/cheesecake.jpg" alt="ベイクドチーズケーキ" loading="lazy" onerror="if(this.src.endsWith('.jpg')){this.src=this.src.replace(/\.jpg$/,'.svg')}else{this.remove()}"></span><span class="menu__name">ベイクドチーズケーキ</span></dt><dd>¥520</dd></div>
+              <div><dt><span class="menu__thumb"><img src="images/scone.jpg" alt="自家製スコーン（2個）" loading="lazy" onerror="if(this.src.endsWith('.jpg')){this.src=this.src.replace(/\.jpg$/,'.svg')}else{this.remove()}"></span><span class="menu__name">自家製スコーン（2個）</span></dt><dd>¥420</dd></div>
+              <div><dt><span class="menu__thumb"><img src="images/cookies.jpg" alt="クッキー盛り合わせ" loading="lazy" onerror="if(this.src.endsWith('.jpg')){this.src=this.src.replace(/\.jpg$/,'.svg')}else{this.remove()}"></span><span class="menu__name">クッキー盛り合わせ</span></dt><dd>¥380</dd></div>
+            </dl>
+          </div>
+          <div class="menu__card fade-in">
+            <h3 class="menu__cat">Lunch</h3>
+            <dl class="menu__list">
+              <div><dt><span class="menu__thumb"><img src="images/sandwich.jpg" alt="こもれびサンド" loading="lazy" onerror="if(this.src.endsWith('.jpg')){this.src=this.src.replace(/\.jpg$/,'.svg')}else{this.remove()}"></span><span class="menu__name">こもれびサンド</span></dt><dd>¥880</dd></div>
+              <div><dt><span class="menu__thumb"><img src="images/quiche.jpg" alt="キッシュプレート" loading="lazy" onerror="if(this.src.endsWith('.jpg')){this.src=this.src.replace(/\.jpg$/,'.svg')}else{this.remove()}"></span><span class="menu__name">キッシュプレート</span></dt><dd>¥980</dd></div>
+              <div><dt><span class="menu__thumb"><img src="images/soup.jpg" alt="本日のスープセット" loading="lazy" onerror="if(this.src.endsWith('.jpg')){this.src=this.src.replace(/\.jpg$/,'.svg')}else{this.remove()}"></span><span class="menu__name">本日のスープセット</span></dt><dd>¥850</dd></div>
+            </dl>
+            <p class="menu__note">ランチはドリンク付き・11:30〜14:00</p>
+          </div>
+        </div>
+        <p class="menu__foot">※ 価格はすべて税込です。コーヒー豆の量り売りも行っています（100g ¥800〜）。</p>
+      </div>
+    </section>
+
+    <!-- お知らせ -->
+    <section class="section news" id="news">
+      <div class="container container--narrow">
+        <div class="section__head">
+          <p class="section__en">News</p>
+          <h2 class="section__title">お知らせ</h2>
+        </div>
+        <ul class="news__list">
+          <li class="fade-in"><time datetime="2026-12-01">2026.12.01</time><span class="tag">新商品</span><a href="#">冬限定「ジンジャーシナモンラテ」はじまりました</a></li>
+          <li class="fade-in"><time datetime="2026-11-20">2026.11.20</time><span class="tag tag--info">営業</span><a href="#">年末年始の営業時間のお知らせ</a></li>
+          <li class="fade-in"><time datetime="2026-11-05">2026.11.05</time><span class="tag tag--event">イベント</span><a href="#">ハンドドリップ教室を開催します（12/14）</a></li>
+          <li class="fade-in"><time datetime="2026-10-15">2026.10.15</time><span class="tag">新商品</span><a href="#">エチオピア産の新しい豆が入荷しました</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- アクセス -->
+    <section class="section access" id="access">
+      <div class="container">
+        <div class="section__head">
+          <p class="section__en">Access</p>
+          <h2 class="section__title">店舗情報・アクセス</h2>
+        </div>
+        <div class="access__grid">
+          <table class="info-table fade-in">
+            <tr><th>店名</th><td>こもれび珈琲店</td></tr>
+            <tr><th>住所</th><td>〒000-0000<br>東京都○○区△△町1-2-3 こもれびビル1F</td></tr>
+            <tr><th>電話</th><td><a href="tel:0000000000">00-0000-0000</a></td></tr>
+            <tr><th>営業時間</th><td>8:00〜19:00（L.O. 18:30）</td></tr>
+            <tr><th>定休日</th><td>毎週水曜日</td></tr>
+            <tr><th>席数</th><td>20席（テラス席あり）</td></tr>
+            <tr><th>アクセス</th><td>○○駅 東口より徒歩5分</td></tr>
+          </table>
+          <div class="map fade-in" aria-label="地図（ここにGoogleマップを埋め込めます）">
+            <div class="map__placeholder">
+              <p>ここに地図を埋め込みます</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- お問い合わせ -->
+    <section class="section contact" id="contact">
+      <div class="container container--narrow">
+        <div class="section__head">
+          <p class="section__en">Contact</p>
+          <h2 class="section__title">お問い合わせ</h2>
+        </div>
+        <p class="contact__lead">ご予約・貸切・豆の卸売りなど、お気軽にご相談ください。</p>
+        <form class="form" id="contact-form" novalidate>
+          <div class="form__row">
+            <label for="name">お名前<span class="req">必須</span></label>
+            <input type="text" id="name" name="name" required autocomplete="name">
+          </div>
+          <div class="form__row">
+            <label for="email">メールアドレス<span class="req">必須</span></label>
+            <input type="email" id="email" name="email" required autocomplete="email">
+          </div>
+          <div class="form__row">
+            <label for="type">お問い合わせ種別</label>
+            <select id="type" name="type">
+              <option>ご予約について</option>
+              <option>貸切・イベントについて</option>
+              <option>コーヒー豆の購入・卸売り</option>
+              <option>その他</option>
+            </select>
+          </div>
+          <div class="form__row">
+            <label for="message">お問い合わせ内容<span class="req">必須</span></label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--block">送信する</button>
+          <p class="form__status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- フッター -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <p class="footer__logo">こもれび珈琲店</p>
+        <p class="footer__info">東京都○○区△△町1-2-3<br>8:00〜19:00 / 水曜定休</p>
+      </div>
+      <ul class="footer__nav">
+        <li><a href="#about">私たちについて</a></li>
+        <li><a href="#menu">メニュー</a></li>
+        <li><a href="#news">お知らせ</a></li>
+        <li><a href="#access">アクセス</a></li>
+        <li><a href="#contact">お問い合わせ</a></li>
+      </ul>
+    </div>
+    <p class="footer__copy">&copy; <span id="year"></span> Cafe Komorebi</p>
+  </footer>
+
+  <a href="#top" class="to-top" aria-label="ページの先頭へ">↑</a>
+
+  <script src="script.js?v=3"></script>
+</body>
+</html>
