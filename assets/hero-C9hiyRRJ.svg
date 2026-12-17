@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6ead8"/><stop offset="1" stop-color="#eedcc4"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dfeccb"/><stop offset="1" stop-color="#f4f1d6"/>
+    </linearGradient>
+    <linearGradient id="ray" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff6c8" stop-opacity=".75"/><stop offset="1" stop-color="#fff6c8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#wall)"/>
+
+  <!-- 窓 -->
+  <rect x="70" y="110" width="330" height="430" rx="165" fill="url(#sky)"/>
+  <g fill="#9fb37a" opacity=".85">
+    <circle cx="130" cy="200" r="60"/><circle cx="210" cy="170" r="55"/><circle cx="320" cy="210" r="70"/>
+    <circle cx="110" cy="300" r="45"/><circle cx="360" cy="320" r="50"/>
+  </g>
+  <g fill="#8a9a5b" opacity=".7">
+    <circle cx="170" cy="240" r="40"/><circle cx="270" cy="250" r="45"/>
+  </g>
+  <rect x="70" y="110" width="330" height="430" rx="165" fill="none" stroke="#fff" stroke-width="16"/>
+  <path d="M235 110v430M70 330h330" stroke="#fff" stroke-width="10"/>
+  <rect x="50" y="535" width="370" height="22" rx="8" fill="#c9a27e"/>
+
+  <!-- 木もれ日の光 -->
+  <path d="M400 150 L1100 900 L780 900 L340 300z" fill="url(#ray)"/>
+  <path d="M380 380 L900 900 L700 900 L330 470z" fill="url(#ray)" opacity=".7"/>
+  <g fill="#fff8d6" opacity=".55">
+    <circle cx="620" cy="640" r="18"/><circle cx="700" cy="720" r="12"/><circle cx="560" cy="560" r="10"/>
+    <circle cx="820" cy="800" r="16"/><circle cx="760" cy="690" r="8"/>
+  </g>
+
+  <!-- 吊りランプ -->
+  <g stroke="#6b4a36" stroke-width="3">
+    <path d="M620 0v120M980 0v90"/>
+  </g>
+  <path d="M580 120h80l-10 40h-60z" fill="#6b4a36"/><ellipse cx="620" cy="166" rx="16" ry="8" fill="#ffe9a8"/>
+  <path d="M945 90h70l-8 34h-54z" fill="#8a9a5b"/><ellipse cx="980" cy="129" rx="14" ry="7" fill="#ffe9a8"/>
+
+  <!-- 右の棚 -->
+  <g>
+    <rect x="1180" y="190" width="340" height="14" rx="5" fill="#a87a55"/>
+    <rect x="1180" y="350" width="340" height="14" rx="5" fill="#a87a55"/>
+    <!-- 上段：瓶とカップ -->
+    <rect x="1200" y="120" width="54" height="70" rx="10" fill="#fff" opacity=".9"/><rect x="1200" y="150" width="54" height="40" rx="8" fill="#6b4a36"/>
+    <rect x="1270" y="135" width="48" height="55" rx="10" fill="#fff" opacity=".9"/><rect x="1270" y="160" width="48" height="30" rx="8" fill="#c9a27e"/>
+    <path d="M1345 150h50v22a18 18 0 0 1-18 18h-14a18 18 0 0 1-18-18z" fill="#fff"/><path d="M1395 156h6a9 9 0 0 1 0 18h-6" fill="none" stroke="#fff" stroke-width="5"/>
+    <path d="M1430 150h50v22a18 18 0 0 1-18 18h-14a18 18 0 0 1-18-18z" fill="#f3c6c0"/><path d="M1480 156h6a9 9 0 0 1 0 18h-6" fill="none" stroke="#f3c6c0" stroke-width="5"/>
+    <!-- 下段：植物と本 -->
+    <path d="M1210 300h60l-8 50h-44z" fill="#d98c5f"/>
+    <g fill="#8a9a5b"><ellipse cx="1225" cy="280" rx="14" ry="26" transform="rotate(-25 1225 280)"/><ellipse cx="1255" cy="275" rx="14" ry="28" transform="rotate(20 1255 275)"/><ellipse cx="1240" cy="265" rx="12" ry="30"/></g>
+    <rect x="1320" y="270" width="22" height="80" rx="3" fill="#6b4a36"/><rect x="1346" y="285" width="20" height="65" rx="3" fill="#8a9a5b"/><rect x="1370" y="278" width="24" height="72" rx="3" fill="#c9a27e"/>
+    <rect x="1420" y="300" width="80" height="50" rx="25" fill="#fff" opacity=".9"/>
+  </g>
+
+  <!-- 左下の観葉植物 -->
+  <g>
+    <path d="M150 760h120l-16 120h-88z" fill="#c98a5f"/>
+    <g fill="#7d9150">
+      <ellipse cx="170" cy="690" rx="24" ry="70" transform="rotate(-30 170 690)"/>
+      <ellipse cx="250" cy="680" rx="24" ry="75" transform="rotate(28 250 680)"/>
+      <ellipse cx="210" cy="660" rx="22" ry="90"/>
+    </g>
+    <g fill="#9fb37a">
+      <ellipse cx="135" cy="730" rx="18" ry="50" transform="rotate(-55 135 730)"/>
+      <ellipse cx="285" cy="725" rx="18" ry="50" transform="rotate(55 285 725)"/>
+    </g>
+  </g>
+
+  <!-- 右下のカウンターとカップ -->
+  <rect x="1100" y="740" width="560" height="40" rx="10" fill="#8a5f43"/>
+  <rect x="1120" y="780" width="520" height="140" fill="#a87a55"/>
+  <path d="M1260 670h90v40a35 35 0 0 1-35 35h-20a35 35 0 0 1-35-35z" fill="#fff"/>
+  <path d="M1350 680h12a18 18 0 0 1 0 36h-14" fill="none" stroke="#fff" stroke-width="9"/>
+  <ellipse cx="1305" cy="670" rx="45" ry="9" fill="#6b4a36"/>
+  <path d="M1290 650c-6-10 6-14 0-26M1315 646c-6-10 6-14 0-26" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+  <path d="M1420 700h110l-12 40h-86z" fill="#fff"/><path d="M1435 700c10-28 70-28 80 0z" fill="#e0ad6a"/>
+
+  <!-- 床 -->
+  <rect y="880" width="1600" height="20" fill="#d9c3a8"/>
+</svg>
