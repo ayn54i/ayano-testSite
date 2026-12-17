@@ -10,6 +10,7 @@
   --c-line: #b8ab9a;
   --c-accent-ink: #84642f; /* 明るい背景用の濃いゴールド */
   --c-white: #fff;
+  --c-header: #eee2c8;    /* ベージュ（ヘッダー） */
   --radius: 2px;
   --shadow: none;
   --font-serif: "Shippori Mincho", serif;
@@ -67,7 +68,7 @@ ul { list-style: none; margin: 0; padding: 0; }
 .header {
   position: sticky; top: 0; z-index: 100;
   height: var(--header-h);
-  background: #e6ddd1;
+  background: var(--c-header);
   color: var(--c-text);
   border-bottom: 1px solid var(--c-line);
 }
@@ -102,7 +103,7 @@ ul { list-style: none; margin: 0; padding: 0; }
 
   .nav {
     position: fixed; inset: 0;
-    background: #e6ddd1;
+    background: var(--c-header);
     display: grid; place-items: center;
     opacity: 0; visibility: hidden; transition: opacity .3s, visibility .3s;
   }
