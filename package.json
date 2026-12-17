@@ -1,0 +1,16 @@
+{
+  "name": "ayano-testsite",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "vite build && gh-pages -d dist -r https://github.com/ayn54i/ayano-testSite.git"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0",
+    "vite": "^8.4.4"
+  }
+}
